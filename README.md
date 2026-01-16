@@ -10,12 +10,9 @@
 
 (https://github.com/Adikajak/IPL-social.git)
 
-
----
-
 ## Description/explication du code
 
-Le projet **IPL Social** est une application TypeScript avec **TDD** et l'intégration dans un environnement **DevOps** avec **GitHub Actions**.
+Le projet **IPL Social** est une application TypeScript avec **TDD** et l'intégration dans un environnement **DevOps** avec **GitHub Actions**
 
 Le cœur du projet est une fonction **`isValidEmail`** qui verifie si une chaîne de caracteres est une adresse email valide, selon les regles:  
 - Il doit contenir au moins un @
@@ -23,8 +20,7 @@ Le cœur du projet est une fonction **`isValidEmail`** qui verifie si une chaîn
 - Il ne peut contenir aucun espace
 - Il doit avoir du texte avant et après le @
 
-Tous les comportements sont testés avec **Jest**, permettant de s'assurer que la fonction fonctionne correctement dans différents cas.  
-
+Tous les comportements sont testés avec **Jest**, permettant de s'assurer que la fonction fonctionne correctement dans différents cas
 
 ## Commande pour executer les tests
 Pour lancer les tests unitaires, utilisez la commande suivante dans le terminal:
